@@ -1,8 +1,24 @@
-# React + Vite
+# Flixora: Movie App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React app to browse movies, TV shows and people, with data from the TMDB API.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Trending, popular, movie, TV show and people pages
+- Detail pages for movies, TV shows and people
+- Trailers inside the app
+- Infinite scroll on long lists
+- Global state with Redux Toolkit
+
+## Tech stack
+
+React, Vite, Redux Toolkit, React Router, Axios, Tailwind CSS, TMDB API
+
+## Run it
+
+Create a `.env` file with `VITE_AUTHORIZATION_KEY` set to your TMDB token (`Bearer <token>`), then:
+
+```bash
+npm install
+npm run dev
+```
