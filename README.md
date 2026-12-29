@@ -2,6 +2,8 @@
 
 A React app to browse movies, TV shows and people, with data from the TMDB API.
 
+**Live demo:** https://movieappreact-rho.vercel.app
+
 ## Features
 
 - Trending, popular, movie, TV show and people pages
@@ -16,7 +18,7 @@ React, Vite, Redux Toolkit, React Router, Axios, Tailwind CSS, TMDB API
 
 ## Run it
 
-Create a `.env` file with `VITE_AUTHORIZATION_KEY` set to your TMDB token (`Bearer <token>`), then:
+Copy `.env.example` to `.env` and add your TMDB token, then:
 
 ```bash
 npm install
